@@ -59,6 +59,7 @@ countryList.addEventListener("click", function (event) {
 
     setNationality(country);
     localStorage.setItem("nationality", code);
+    document.dispatchEvent(new CustomEvent("nationalitychange"))
     dropdown.removeAttribute("open");
 })
 

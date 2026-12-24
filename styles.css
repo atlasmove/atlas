@@ -335,6 +335,35 @@ dd {
     object-fit: cover;
 }
 
+form label {
+    display: block;
+    margin: 16px;
+    font-weight: bold;
+}
+
+form select, form textarea, form button {
+    font: inherit;
+}
+
+form select, form textarea {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 8px 12px;
+    border: 1px solid var(--rule);
+}
+
+form input[type="checkbox"] {
+    display: inline-block;
+    width: auto;
+    margin-right: 8px;
+}
+
+input {
+    padding-left: 10px;
+    padding-top: 5px;
+    padding-bottom: 5px;
+}
+
 @media (max-width: 600px) {
     .continent-grid {
         grid-template-columns: 1fr;
